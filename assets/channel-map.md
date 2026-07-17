@@ -21,9 +21,18 @@ out, any domain forums/Slacks, and whether Show HN fits. Worked example rows:
 | Audio / broadcast | a loudness-compliance CLI | r/audioengineering, r/audiopost | Show HN; ffmpeg community lists |
 | Agent tooling meta | a twin-compatibility spec | r/LocalLLaMA, r/LLMDevs, r/AI_Agents | dev.to; X thread; HN |
 | Civic data | a permit-status lookup | city/region subs, r/RealEstate | civic-tech Slacks |
+| AI tooling for a hobby (games, art, writing) | an AI game-rules engine | **r/LocalLLaMA, r/AI_Agents — NOT the hobby's enthusiast subs** | Show HN; X thread |
 
 The meta-story ("how and why I build agent-native tools") often out-performs
 any single tool's launch — consider one meta post per portfolio, not per tool.
+
+**Route around hostile rooms.** When a tool is AI applied to a hobby (tabletop
+games, art, fiction), the hobby's enthusiast communities are often actively
+hostile to AI tooling — posting there burns the launch and the account. Route to
+the *builder* audience instead (r/LocalLLaMA, r/AI_Agents) with a **findings
+angle**, not a promo: "I benchmarked X and here's what I learned" lands where "I
+built X for your hobby" gets flamed. The people who benchmark their own models are
+the ones who adopt an agent tool anyway.
 
 ## Surface rules (avoid self-inflicted bans)
 

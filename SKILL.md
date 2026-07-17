@@ -115,6 +115,15 @@ Two tracks; route by domain. See `assets/channel-map.md` for surface rules.
   upstream example PRs into framework `examples/` (pydantic-ai, LangChain,
   LlamaIndex, smolagents, CrewAI); GEO'd README; awesome-lists; GitHub topics;
   `llms.txt`.
+  - **If the tool is an MCP server, follow
+    [assets/mcp-server-launch-playbook.md](assets/mcp-server-launch-playbook.md)
+    end-to-end.** It fixes the dependency order (glama.json + Dockerfile +
+    server.json + ownership marker BEFORE any publish; Glama BEFORE the awesome-mcp
+    PR), collapses the human surface to one batched "log in + run a couple
+    commands" handoff, and lists the exact gotchas (macOS twine keyring hang,
+    server.json launching the CLI not the server, the forced-marker point release,
+    the ≤100-char registry description) that otherwise arrive as "you missed a
+    step" bot emails.
 - **Track B — Human distribution:** Show HN, one domain subreddit, X thread,
   dev.to. The meta-story ("I build agent-native tools") often out-performs any
   single tool.

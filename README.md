@@ -19,6 +19,7 @@ Then ask your agent to "launch" or "promote" a repo. It will produce a readiness
 ## What's in the box
 
 - [SKILL.md](SKILL.md) — the playbook: 7 phases from readiness audit to follow-up tracking
+- [assets/mcp-server-launch-playbook.md](assets/mcp-server-launch-playbook.md) — **if your tool is an MCP server, this is the one to read.** The exact dependency order + prerequisites for PyPI → Glama → awesome-mcp-servers → the official MCP registry, so requirements never arrive as "you missed a step" emails and the human surface collapses to one batched login
 - [assets/channel-map.md](assets/channel-map.md) — agent-discoverability surfaces (registries, awesome-lists, framework examples) + human-channel rules that keep you from getting banned
 - [assets/asset-templates.md](assets/asset-templates.md) — Show HN / Reddit / X / registry / example-PR templates, with the local-model drafting lessons baked in
 - [examples/agent-compat-launch-packet.md](examples/agent-compat-launch-packet.md) — a real launch packet produced by this kit (for [agent-compat](https://github.com/chaoz23/agent-compat), a spec-first project — the harder scoring case)

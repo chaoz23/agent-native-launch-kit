@@ -20,6 +20,13 @@ design constraints get misfiled as weaknesses; for X, add "no hashtags, no
 emoji, first person singular" or small models emit recognizable slop. Body
 prose is ~80% usable; titles need a synthesis pass.
 
+**Verify the draft actually came back before you depend on it.** Local-model
+draft pipelines fail *silently* — empty output with a zero exit code — often
+enough that "the batch ran" is not evidence it produced text. Check the output is
+non-empty (and looks like the ask) before building on it; fall back to drafting
+directly rather than shipping a blank. A launch packet with empty draft sections
+is worse than one you wrote by hand.
+
 ## Show HN
 
 ```
