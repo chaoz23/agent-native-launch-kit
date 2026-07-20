@@ -14,6 +14,20 @@ git clone https://github.com/chaoz23/agent-native-launch-kit ~/.claude/skills/la
 
 Then ask your agent to "launch" or "promote" a repo. It will produce a readiness scorecard (0–100), fix the cheap gaps itself (topics, `llms.txt`, README sections), name the critical-path unlock, and emit a single launch packet with ready-to-post drafts.
 
+**With other coding agents:** keep the whole repo available, not just
+`SKILL.md`. The playbook links into `assets/` and `examples/`, so a portable
+install is:
+
+```bash
+git clone https://github.com/chaoz23/agent-native-launch-kit ./agent-native-launch-kit
+```
+
+Then point your agent at `agent-native-launch-kit/SKILL.md` and ask it to follow
+the linked assets as needed. A tiny smoke prompt:
+
+> Read `agent-native-launch-kit/SKILL.md`, run the launch readiness audit on this
+> repo itself, and name the single critical-path unlock before any posting draft.
+
 **As a document:** read [SKILL.md](SKILL.md) top to bottom; it's the whole method.
 
 ## What's in the box
