@@ -146,8 +146,7 @@ For each chosen channel, draft the artifact (templates in
 2. Edit for voice, accuracy, and channel rules (title length, self-promo norms).
 3. Save everything as **one launch packet per repo** — scorecard, positioning,
    channels, all drafts, execution-split table, tracking plan. One file the
-   human can read top-to-bottom and act on. Example:
-   `examples/agent-compat-launch-packet.md`.
+   human can read top-to-bottom and act on.
 
 Minimum set: Show HN post, one Reddit post, an X thread, an MCP registry
 submission (if MCP), one upstream example PR plan.
